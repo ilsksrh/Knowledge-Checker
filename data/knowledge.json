@@ -1,0 +1,176 @@
+[ {
+  "id" : 1,
+  "category" : "Geography",
+  "question" : "What is the capital of Germany?",
+  "answer" : "Berlin",
+  "lastAsked" : "2026-03-05T20:20:41.348498200",
+  "history" : [ true ]
+}, {
+  "id" : 2,
+  "category" : "History",
+  "question" : "When did Christopher Columbus discover the Americas",
+  "answer" : "1492",
+  "lastAsked" : "2026-03-05T20:27:17.190282400",
+  "history" : [ false, true, false, true ]
+}, {
+  "id" : 3,
+  "category" : "Culture",
+  "question" : "Who is the director and writer of movie Star Wars 'A New Hope'?",
+  "answer" : "George Lucas",
+  "lastAsked" : "2026-01-30T16:51:36",
+  "history" : [ true ]
+}, {
+  "id" : 4,
+  "category" : "Geography",
+  "question" : "What is the largest ocean on Earth?",
+  "answer" : "Pacific Ocean",
+  "lastAsked" : "2026-03-05T20:27:01.859608400",
+  "history" : [ false, false ]
+}, {
+  "id" : 5,
+  "category" : "Science",
+  "question" : "What planet is known as the Red Planet?",
+  "answer" : "Mars",
+  "lastAsked" : "2026-03-05T20:27:50.417295100",
+  "history" : [ true ]
+}, {
+  "id" : 6,
+  "category" : "Culture",
+  "question" : "Who wrote the Harry Potter books?",
+  "answer" : "J.K. Rowling",
+  "lastAsked" : "2026-03-05T20:27:46.697073500",
+  "history" : [ false, false ]
+}, {
+  "id" : 7,
+  "category" : "Geography",
+  "question" : "Which continent is Egypt in?",
+  "answer" : "Africa",
+  "lastAsked" : "2026-03-05T20:26:27.058716300",
+  "history" : [ true ]
+}, {
+  "id" : 8,
+  "category" : "Science",
+  "question" : "What is the value of Pi rounded to two decimal places?",
+  "answer" : "3.14",
+  "lastAsked" : "2026-03-05T20:26:35.157932700",
+  "history" : [ false, true, true ]
+}, {
+  "id" : 9,
+  "category" : "History",
+  "question" : "In which country did the Olympic Games originate?",
+  "answer" : "Greece",
+  "lastAsked" : "2026-03-05T20:27:41.219063500",
+  "history" : [ false, false, false, true, true ]
+}, {
+  "id" : 10,
+  "category" : "Science",
+  "question" : "What is H2O more commonly known as?",
+  "answer" : "Water",
+  "lastAsked" : "2026-03-05T20:27:21.181642200",
+  "history" : [ false, true, true ]
+}, {
+  "id" : 11,
+  "category" : "Geography",
+  "question" : "What is the capital city of France?",
+  "answer" : "Paris",
+  "lastAsked" : "2026-03-05T20:26:02.647953300",
+  "history" : [ true ]
+}, {
+  "id" : 12,
+  "category" : "History",
+  "question" : "Who sailed across the Atlantic Ocean in 1492?",
+  "answer" : "Christopher Columbus",
+  "lastAsked" : null,
+  "history" : [ ]
+}, {
+  "id" : 13,
+  "category" : "Science",
+  "question" : "What do bees make?",
+  "answer" : "Honey",
+  "lastAsked" : "2026-03-05T20:21:12.830286100",
+  "history" : [ true ]
+}, {
+  "id" : 14,
+  "category" : "Geography",
+  "question" : "Which country is famous for the pyramids?",
+  "answer" : "Egypt",
+  "lastAsked" : "2026-03-05T20:26:06.736620",
+  "history" : [ false, false, true, true ]
+}, {
+  "id" : 15,
+  "category" : "Geography",
+  "question" : "What is the capital city of Germany?",
+  "answer" : "Berlin",
+  "lastAsked" : null,
+  "history" : [ ]
+}, {
+  "id" : 16,
+  "category" : "Food & Cooking",
+  "question" : "Which country is famous for inventing pizza?",
+  "answer" : "Italy",
+  "lastAsked" : "2026-03-05T20:26:44.504413900",
+  "history" : [ true ]
+}, {
+  "id" : 17,
+  "category" : "Geography",
+  "question" : "Which river flows through Budapest?",
+  "answer" : "Danube",
+  "lastAsked" : "2026-03-05T20:25:58.629873",
+  "history" : [ false, false, false, false, true, true ]
+}, {
+  "id" : 18,
+  "category" : "Geography",
+  "question" : "What is the capital city of Austria?",
+  "answer" : "Vienna",
+  "lastAsked" : "2026-03-05T20:26:17.707820100",
+  "history" : [ false, false, true ]
+}, {
+  "id" : 19,
+  "category" : "Culture",
+  "question" : "Which famous composer was born in Salzburg, Austria?",
+  "answer" : "Wolfgang Amadeus Mozart",
+  "lastAsked" : null,
+  "history" : [ ]
+}, {
+  "id" : 20,
+  "category" : "Geography",
+  "question" : "What is the highest mountain in the Alps?",
+  "answer" : "Mont Blanc",
+  "lastAsked" : "2026-03-05T20:27:25.095056100",
+  "history" : [ false ]
+}, {
+  "id" : 21,
+  "category" : "Culture",
+  "question" : "Which famous festival with masks is held in Venice?",
+  "answer" : "Carnival",
+  "lastAsked" : "2026-03-05T20:25:52.488328300",
+  "history" : [ false, true, true ]
+}, {
+  "id" : 22,
+  "category" : "Art",
+  "question" : "Which famous composer became deaf but continued to write music?",
+  "answer" : "Beethoven",
+  "lastAsked" : null,
+  "history" : [ ]
+}, {
+  "id" : 23,
+  "category" : "Art",
+  "question" : "What is the name of the musical instrument with black and white keys?",
+  "answer" : "Piano",
+  "lastAsked" : null,
+  "history" : [ ]
+}, {
+  "id" : 24,
+  "category" : "Nature",
+  "question" : "Which bird is known for mimicking sounds and speech?",
+  "answer" : "Parrot",
+  "lastAsked" : "2026-03-05T20:24:51.342322300",
+  "history" : [ true ]
+}, {
+  "id" : 25,
+  "category" : "Nature",
+  "question" : "What is the name of the colorful arc seen in the sky after rain?",
+  "answer" : "Rainbow",
+  "lastAsked" : null,
+  "history" : [ ]
+} ]
